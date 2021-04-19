@@ -18,8 +18,6 @@ https://pub.towardsai.net/recommendation-systems-104bdfe3f93f
 
 *a trier*
 
-https://pub.towardsai.net/recommendation-systems-104bdfe3f93f
-
 https://buomsoo-kim.github.io/recommender%20systems/2020/05/30/Recommender-systems-collab-filtering-1.md/
 
 https://machinelearningmastery.com/recommender-systems-resources/
