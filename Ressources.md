@@ -10,10 +10,7 @@ https://www.datacamp.com/community/tutorials/recommender-systems-python
 
 *Collaborative filtering based*
 
-https://realpython.com/build-recommendation-engine-collaborative-filtering/
-
-
-</br>
+https://realpython.com/build-recommendation-engine-collaborative-filtering/ </br>
 
 https://www.datacamp.com/community/tutorials/recommender-systems-python 
 
