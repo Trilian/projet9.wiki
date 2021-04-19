@@ -6,6 +6,8 @@ https://github.com/shik3519/collaborative-filtering/blob/master/recommendation-s
 
 *Content based*
 
+https://www.datacamp.com/community/tutorials/recommender-systems-python
+
 *Collaborative filtering based*
 
 https://realpython.com/build-recommendation-engine-collaborative-filtering/
