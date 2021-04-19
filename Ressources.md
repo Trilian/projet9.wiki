@@ -8,6 +8,10 @@ https://github.com/shik3519/collaborative-filtering/blob/master/recommendation-s
 
 *Collaborative filtering based*
 
+https://www.datacamp.com/community/tutorials/recommender-systems-python 
+
+https://realpython.com/build-recommendation-engine-collaborative-filtering/ 
+
 https://pub.towardsai.net/recommendation-systems-104bdfe3f93f
 
 https://buomsoo-kim.github.io/recommender%20systems/2020/05/30/Recommender-systems-collab-filtering-1.md/
