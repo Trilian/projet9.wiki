@@ -13,11 +13,10 @@ https://www.datacamp.com/community/tutorials/recommender-systems-python
 https://realpython.com/build-recommendation-engine-collaborative-filtering/
 
 
-
+</br>
 
 https://www.datacamp.com/community/tutorials/recommender-systems-python 
 
-https://realpython.com/build-recommendation-engine-collaborative-filtering/ 
 
 https://pub.towardsai.net/recommendation-systems-104bdfe3f93f
 
